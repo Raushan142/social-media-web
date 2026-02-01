@@ -20,7 +20,6 @@ app.get('/',function(req,res){
 });
 
 
-
 app.get("/profile/upload",function(req,res){
     res.render("profileupload");
 });
